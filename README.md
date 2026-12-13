@@ -23,6 +23,8 @@ Principal backend architect, Yerevan. I build payment and banking platforms on .
 
 - [Wakeshot](https://github.com/HaikAsatryan/wakeshot): keeps a Windows PC awake while an AI agent works. Rust.
 
-Since early 2026 AI agents write most of this code to my design; I review it and publish how it was tested.
+Since early 2026 AI agents write most of this code to my design; I review it and publish how it was tested. The
+rules they follow are in the CLAUDE.md files, for example in
+[ResultCrafter](https://github.com/HaikAsatryan/ResultCrafter/blob/HEAD/CLAUDE.md).
 
 [LinkedIn](https://www.linkedin.com/in/haikasatryan) · [dev.to](https://dev.to/haikasatryan)
