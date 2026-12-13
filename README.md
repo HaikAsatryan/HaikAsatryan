@@ -1,54 +1,28 @@
 # Haik Asatryan
 
-**CTO & Principal Backend Architect** at [PandaTech LLC](https://pandatech.it). Building modular fintech platforms in .NET.
+Principal backend architect, Yerevan. I build payment and banking platforms on .NET and PostgreSQL.
 
-Yerevan, Armenia
+**Libraries**
 
-## About
+- [ResultCrafter](https://github.com/HaikAsatryan/ResultCrafter): return errors instead of throwing them; ASP.NET Core
+  answers with RFC 9457.
+- [EFCore.PostgresExtensions](https://www.nuget.org/packages/Pandatech.EFCore.PostgresExtensions): row locking with SKIP
+  LOCKED and more for EF Core. 84K downloads (Dec 2026).
+- [MassTransit outbox](https://www.nuget.org/packages/Pandatech.MassTransit.EfCoreOutbox): transactional outbox and inbox
+  for services with several databases.
 
-I lead a 21-person software team across backend, mobile, DevOps, QA, and design, while personally architecting and developing the backend stack. Focus areas: high-throughput payment infrastructure, distributed systems with MassTransit and RabbitMQ, PostgreSQL performance, and pragmatic open source tooling for the .NET ecosystem.
+**Measured, not guessed**
 
-- Author of **15+ active NuGet packages** (25+ published total), spanning result patterns, EF Core extensions, and infrastructure utilities.
-- 3.5 years architecting a modular fintech platform (payments, accounts) currently running in production for [EasyPay](https://easypay.am).
-- Career path: PwC Armenia audit, CFO at a payments company, banking, then a deliberate pivot into software engineering.
-- MBA, American University of Armenia. 9 of 13 ACCA exams completed.
+- [Go vs .NET](https://github.com/HaikAsatryan/go-vs-dotnet-benchmark) and
+  [Java vs .NET](https://github.com/HaikAsatryan/java-vs-dotnet-benchmark): what the same service costs to run.
+- [pg-bench-real](https://github.com/HaikAsatryan/pg-bench-real): how many real transactions one PostgreSQL node commits.
+- [Armenian bank financials](https://github.com/HaikAsatryan/armenian-bank-financials): audited numbers of all 17 banks as
+  open data.
 
-## Tech Stack
+**Tools**
 
-![C#](https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=csharp&logoColor=white)
-![.NET](https://img.shields.io/badge/.NET-512BD4?style=flat-square&logo=dotnet&logoColor=white)
-![ASP.NET Core](https://img.shields.io/badge/ASP.NET%20Core-512BD4?style=flat-square&logo=dotnet&logoColor=white)
-![EF Core](https://img.shields.io/badge/EF%20Core-512BD4?style=flat-square&logo=.net&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
-![RabbitMQ](https://img.shields.io/badge/RabbitMQ-FF6600?style=flat-square&logo=rabbitmq&logoColor=white)
-![MassTransit](https://img.shields.io/badge/MassTransit-FF6600?style=flat-square&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
-![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=flat-square&logo=prometheus&logoColor=white)
-![Grafana](https://img.shields.io/badge/Grafana-F46800?style=flat-square&logo=grafana&logoColor=white)
-![Elastic](https://img.shields.io/badge/Elastic-005571?style=flat-square&logo=elastic&logoColor=white)
+- [Wakeshot](https://github.com/HaikAsatryan/wakeshot): keeps a Windows PC awake while an AI agent works. Rust.
 
-## Featured Open Source
+Since early 2026 AI agents write most of this code to my design; I review it and publish how it was tested.
 
-| Package | Description | Downloads |
-|---|---|---|
-| [Pandatech.EFCore.PostgresExtensions](https://www.nuget.org/packages/Pandatech.EFCore.PostgresExtensions) | PostgreSQL-specific extensions for EF Core. | ![NuGet](https://img.shields.io/nuget/dt/Pandatech.EFCore.PostgresExtensions?style=flat-square&label=) |
-| [Pandatech.SharedKernel](https://www.nuget.org/packages/Pandatech.SharedKernel) | Shared kernel building blocks for clean-architecture .NET services. | ![NuGet](https://img.shields.io/nuget/dt/Pandatech.SharedKernel?style=flat-square&label=) |
-| [Pandatech.GridifyExtensions](https://www.nuget.org/packages/Pandatech.GridifyExtensions) | Extensions over Gridify for filtering, sorting, and paging. | ![NuGet](https://img.shields.io/nuget/dt/Pandatech.GridifyExtensions?style=flat-square&label=) |
-| [ResultCrafter](https://www.nuget.org/packages/ResultCrafter.Core) | Result pattern for .NET. | ![NuGet](https://img.shields.io/nuget/dt/ResultCrafter.Core?style=flat-square&label=) |
-
-Full catalogue: [@PandaTechAM](https://github.com/PandaTechAM) on GitHub, [HaikAsatryan on NuGet](https://www.nuget.org/profiles/HaikAsatryan).
-
-## Selected Writing
-
-- [I'm a .NET developer. I benchmarked Java vs C# and I didn't like the answer. Again.](https://dev.to/haikasatryan/im-a-net-developer-i-benchmarked-java-vs-c-and-i-didnt-like-the-answer-again-164n) on Dev.to
-- [I'm a .NET developer. I spent two months benchmarking Go vs C#, and I didn't like the answer](https://dev.to/haikasatryan/im-a-net-developer-i-spent-two-months-benchmarking-go-vs-c-and-i-didnt-like-the-answer-31fm) on Dev.to
-- [PostgreSQL write performance: what the benchmarks won't tell you](https://dev.to/haikasatryan/postgresql-write-performance-what-the-benchmarks-wont-tell-you-mm7) on Dev.to
-
-## Connect
-
-- LinkedIn: [linkedin.com/in/haikasatryan](https://linkedin.com/in/haikasatryan)
-- Dev.to: [@haikasatryan](https://dev.to/haikasatryan)
-- Email: [haik.asatryan.95@gmail.com](mailto:haik.asatryan.95@gmail.com)
-- Company: [pandatech.it](https://pandatech.it)
+[LinkedIn](https://www.linkedin.com/in/haikasatryan) · [dev.to](https://dev.to/haikasatryan)
